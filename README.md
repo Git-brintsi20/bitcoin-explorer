@@ -1,6 +1,8 @@
 # Bitcoin Blockchain Explorer
 
-A lightweight, real-time Bitcoin testnet blockchain explorer built with Next.js 14, TypeScript, and TailwindCSS. This application provides an intuitive interface to explore Bitcoin blocks, transactions, mempool activity, and address information.
+A lightweight, real-time Bitcoin testnet blockchain explorer built with Next.js 16, TypeScript, and TailwindCSS. This application provides an intuitive interface to explore Bitcoin blocks, transactions, mempool activity, and address information.
+
+**🔗 Live Demo: [bitcoin-explorer-puce.vercel.app](https://bitcoin-explorer-puce.vercel.app/)**
 
 ![Bitcoin Explorer](https://img.shields.io/badge/Bitcoin-Explorer-orange?style=for-the-badge&logo=bitcoin)
 ![Next.js](https://img.shields.io/badge/Next.js-16-black?style=for-the-badge&logo=next.js)
