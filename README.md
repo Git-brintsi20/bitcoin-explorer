@@ -3,9 +3,9 @@
 A lightweight, real-time Bitcoin testnet blockchain explorer built with Next.js 14, TypeScript, and TailwindCSS. This application provides an intuitive interface to explore Bitcoin blocks, transactions, mempool activity, and address information.
 
 ![Bitcoin Explorer](https://img.shields.io/badge/Bitcoin-Explorer-orange?style=for-the-badge&logo=bitcoin)
-![Next.js](https://img.shields.io/badge/Next.js-14-black?style=for-the-badge&logo=next.js)
+![Next.js](https://img.shields.io/badge/Next.js-16-black?style=for-the-badge&logo=next.js)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=for-the-badge&logo=typescript)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3-06B6D4?style=for-the-badge&logo=tailwindcss)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-4-06B6D4?style=for-the-badge&logo=tailwindcss)
 
 ## ✨ Features
 
@@ -49,7 +49,7 @@ A lightweight, real-time Bitcoin testnet blockchain explorer built with Next.js 
 
 ## 🚀 Tech Stack
 
-- **Frontend Framework:** Next.js 14 (App Router)
+- **Frontend Framework:** Next.js 16 (App Router)
 - **Language:** TypeScript
 - **Styling:** TailwindCSS
 - **Charts:** Chart.js + react-chartjs-2
@@ -86,7 +86,7 @@ This project uses the free Blockstream.info API for Bitcoin testnet data:
 
 1. **Clone the repository**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/Git-brintsi20/bitcoin-explorer.git
    cd bitcoin-explorer
    ```
 
@@ -120,7 +120,7 @@ npm start
 4. Vercel will automatically detect Next.js and configure the build
 5. Deploy! Your app will be live in seconds
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=YOUR_REPO_URL)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Git-brintsi20/bitcoin-explorer)
 
 ### Environment Variables
 No environment variables are required! This app uses public APIs only.
@@ -152,7 +152,8 @@ bitcoin-explorer/
 ├── public/               # Static assets
 ├── package.json
 ├── tsconfig.json
-├── tailwind.config.ts
+├── postcss.config.mjs    # TailwindCSS 4 config
+├── LICENSE
 └── README.md
 ```
 
@@ -202,7 +203,7 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ## 👨‍💻 Author
 
-Built with ❤️ during the Summer of Bitcoin program
+Built by [Git-brintsi20](https://github.com/Git-brintsi20) during the Summer of Bitcoin program
 
 ## 🙏 Acknowledgments
 
